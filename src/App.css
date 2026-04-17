@@ -1,0 +1,42 @@
+/* ==========================================================================
+   Agent Builder — App layout
+   Same structure as AgentBuilderPage story, but standalone.
+   ========================================================================== */
+
+.app {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: var(--font-family);
+}
+
+.app__main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.app__content {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.app__canvas {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  background-color: var(--color-canvas-wrapper-bg);
+}
+
+/* Override the white canvas interior to match the wrapper background */
+.app__canvas .workflow-canvas {
+  background-color: #F4F6F7;
+}
